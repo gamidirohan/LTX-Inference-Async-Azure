@@ -1,0 +1,43 @@
+{
+  "1": {
+    "class_type": "LoadImage",
+    "inputs": {
+      "image": "{{input_image}}",
+      "upload": "image"
+    }
+  },
+  "2": {
+    "class_type": "CLIPTextEncode",
+    "inputs": {
+      "text": "{{prompt}}"
+    }
+  },
+  "3": {
+    "class_type": "PrimitiveSeed",
+    "inputs": {
+      "value": "{{seed}}"
+    }
+  },
+  "4": {
+    "class_type": "PrimitiveSteps",
+    "inputs": {
+      "value": "{{steps}}"
+    }
+  },
+  "5": {
+    "class_type": "PrimitiveGuidance",
+    "inputs": {
+      "value": "{{guidance}}"
+    }
+  },
+  "6": {
+    "class_type": "PrimitiveDuration",
+    "inputs": {
+      "seconds": "{{duration_seconds}}"
+    }
+  },
+  "metadata": {
+    "template": "ltx-2.3-image-to-video",
+    "note": "Replace this scaffold with a real ComfyUI-exported LTX-2.3 workflow before production use."
+  }
+}

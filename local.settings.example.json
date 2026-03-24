@@ -1,0 +1,23 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "TELEGRAM_BOT_TOKEN": "replace-me",
+    "TELEGRAM_ALLOWED_CHAT_ID": "123456789",
+    "TELEGRAM_WEBHOOK_SECRET": "replace-me",
+    "AZURE_STORAGE_CONNECTION_STRING": "UseDevelopmentStorage=true",
+    "AZURE_SERVICE_BUS_CONNECTION_STRING": "Endpoint=sb://namespace.servicebus.windows.net/;SharedAccessKeyName=RootManageSharedAccessKey;SharedAccessKey=replace-me",
+    "AZURE_SERVICE_BUS_QUEUE_NAME": "ltx-jobs",
+    "AZURE_TABLE_NAME": "jobstate",
+    "AZURE_JOBS_CONTAINER_NAME": "jobs",
+    "AZURE_RESULTS_CONTAINER_NAME": "results",
+    "AZURE_SUBSCRIPTION_ID": "00000000-0000-0000-0000-000000000000",
+    "AZURE_RESOURCE_GROUP_NAME": "rg-ltx-async",
+    "AZURE_WORKER_VM_NAME": "ltx-worker-01",
+    "WORKFLOW_TEMPLATE_PATH": "workflows/ltx-2.3-image-to-video.json",
+    "COMFYUI_API_URL": "http://127.0.0.1:8188",
+    "COMFYUI_OUTPUT_DIR": "/opt/ComfyUI/output",
+    "COMFYUI_INPUT_DIR": "/opt/ComfyUI/input"
+  }
+}

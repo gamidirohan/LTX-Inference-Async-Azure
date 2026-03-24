@@ -1,0 +1,42 @@
+{
+  "$schema": "https://schema.management.azure.com/schemas/2019-04-01/deploymentParameters.json#",
+  "contentVersion": "1.0.0.0",
+  "parameters": {
+    "projectName": {
+      "value": "ltxasync"
+    },
+    "controlPlaneLocation": {
+      "value": "centralindia"
+    },
+    "workerLocation": {
+      "value": "eastus"
+    },
+    "workerZone": {
+      "value": "1"
+    },
+    "managedImageId": {
+      "value": "/subscriptions/00000000-0000-0000-0000-000000000000/resourceGroups/rg-ltx-images/providers/Microsoft.Compute/images/ltx-gold-image"
+    },
+    "adminUsername": {
+      "value": "azureuser"
+    },
+    "adminPublicKey": {
+      "value": "ssh-rsa replace-me"
+    },
+    "telegramBotToken": {
+      "value": "replace-me"
+    },
+    "telegramAllowedChatId": {
+      "value": "123456789"
+    },
+    "telegramWebhookSecret": {
+      "value": "replace-me"
+    },
+    "adminRetryToken": {
+      "value": "replace-me"
+    },
+    "adminCidr": {
+      "value": "0.0.0.0/0"
+    }
+  }
+}

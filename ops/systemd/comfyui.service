@@ -1,0 +1,17 @@
+[Unit]
+Description=ComfyUI API
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ltx
+Group=ltx
+EnvironmentFile=__ENV_FILE__
+WorkingDirectory=/opt/ComfyUI
+ExecStart=__APP_DIR__/.venv/bin/python main.py --listen 127.0.0.1 --port 8188
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

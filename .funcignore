@@ -1,0 +1,10 @@
+.venv
+tests
+infra
+ops
+skills
+.pytest_cache
+.ruff_cache
+uv.lock
+local.settings.json
+*.md

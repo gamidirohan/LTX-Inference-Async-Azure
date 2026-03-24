@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+*.pyo
+*.pyd
+.env
+local.settings.json
+.coverage
+dist/
+build/
+*.egg-info/
+tmp/
+artifacts/
+infra/bicep/main.json

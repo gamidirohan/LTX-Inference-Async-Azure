@@ -1,0 +1,4 @@
+interface:
+  display_name: "LTX Async Azure"
+  short_description: "Deploy and operate the Telegram LTX Azure stack"
+  default_prompt: "Use $ltx-async-azure to deploy or troubleshoot the Telegram-driven LTX async Azure stack."
